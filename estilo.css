@@ -1,0 +1,14 @@
+:root{--t:#0A1024;--g:#5B6170;--a:#2F5BFF;--c:#007A99;--f:#F4F7FB}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,Inter,"Segoe UI",sans-serif;color:var(--t);background:#fff}
+a{color:var(--c)}.w{max-width:1080px;margin:auto;padding:0 24px}
+header .w{display:flex;justify-content:space-between;align-items:center;padding-block:18px}header img{height:44px;display:block}
+nav a{margin-left:20px;text-decoration:none;color:var(--t);font-weight:500}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;text-wrap:balance}h2{font-size:clamp(26px,3.5vw,38px);letter-spacing:-.02em;line-height:1.15;margin:0 0 14px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center;padding-block:72px 88px}.hero p{font-size:20px;color:var(--g);max-width:30em}
+.pronto{display:inline-block;background:var(--t);color:#fff;border-radius:14px;padding:13px 22px;font-weight:600;margin-top:10px}
+.panel{background:var(--f);border-radius:32px;padding:28px}.panel div{background:#fff;border-radius:18px;padding:16px 20px;margin-bottom:12px}.panel small{color:var(--g);display:block}.panel b{font-size:30px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.panel p{font-size:13px;color:var(--g);margin:0}
+.fila{display:grid;grid-template-columns:1fr 1.6fr;gap:40px;padding-block:44px;border-top:1px solid #E3E8EF}.fila p{margin:0 0 12px;color:var(--g);max-width:38em}.fila strong{color:var(--t)}
+.priv{background:var(--t);color:#fff;padding-block:72px;margin-top:40px}.priv p{color:#C5CCDA;max-width:36em;font-size:19px}.priv a{color:#6FD6FF}
+footer{padding-block:32px;color:var(--g);font-size:15px}footer a{margin-right:18px}
+.doc{max-width:760px;padding-block:32px 72px}.doc h1{font-size:40px}.doc h2{font-size:23px;margin-top:38px}.doc .tabla{overflow-x:auto}.doc table{border-collapse:collapse;font-size:15px;min-width:560px}.doc td,.doc th{border-bottom:1px solid #E3E8EF;padding:10px;text-align:left;vertical-align:top}
+@media(max-width:760px){.hero,.fila{grid-template-columns:1fr;gap:24px}.hero{padding-block:36px 56px}.fila{gap:8px}nav a{margin-left:14px;font-size:15px}header img{height:34px}}
